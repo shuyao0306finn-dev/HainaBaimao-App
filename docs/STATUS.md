@@ -1,42 +1,33 @@
 # Status
 
-## Current Stage
+## Stage
 
-V0 - Repository & Shared Brain
+V0.1 - Product Knowledge Initialization
 
-## Current Task
+## Done
 
-V0 基础设施初始化已完成。
+- Git 本地仓库建立
+- GitHub Private Repository 建立
+- main 分支建立
+- 多 Agent Shared Brain 建立
+- 第一版核心产品规则写入 PRODUCT.md
+- 第一版 Decisions 写入
+- 第一版 Open Questions 整理
 
-## Environment Check
+## Now
 
-- Git: 2.55.0.windows.1
-- GitHub CLI: 2.100.0
-- winget: 1.29.290
-- Git path: `C:\Program Files\Git\cmd\git.exe`
-- GitHub CLI path: `C:\Program Files\GitHub CLI\gh.exe`
-- GitHub account: `shuyao0306finn-dev`
-- Git user.name: 已配置，保持不变
-- Git user.email: 已配置，保持不变
-- Git default branch: main
-- Repository location: `D:\用户文件\Desktop\HainaBaimao-App`
-- GitHub repository: `https://github.com/shuyao0306finn-dev/HainaBaimao-App`
-- GitHub visibility: Private
-- GitHub network: 当前命令行不会自动继承 Windows 用户代理；连接超时时应临时读取并使用当前系统代理，不要写入永久 Git 配置
-- Storage: 固定 NVMe SSD
+- 产品规则继续完善
+- 准备 V1 信息架构
+- 准备页面地图
+- 尚未开始业务开发
 
-## Completed
+## Next
 
-- 已初始化本地 Git 仓库，默认分支为 main。
-- 已建立 V0 共享文档结构。
-- 已登录 GitHub CLI。
-- 已创建 GitHub 私有仓库并推送 main 分支。
-- 未创建任何 App 工程或业务代码。
+1. 确定 V1 功能边界
+2. 设计 App 信息架构 / 页面地图
+3. 再冻结第一版技术架构
+4. 之后才开始代码 Scaffold
 
-## Pending
+## Blockers
 
-- 无。
-
-## Next Step
-
-等待产品负责人安排下一阶段任务。
+None

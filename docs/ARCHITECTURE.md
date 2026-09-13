@@ -1,41 +1,20 @@
 # Architecture
 
-## Current Stage
+## Current Status
 
-V0 - Repository & Shared Brain
+当前处于 `V0.1 - Product Knowledge Initialization`。尚未正式冻结客户端、服务端、数据库、管理后台或 HarmonyOS 技术栈。
 
-## Confirmed Architecture
+## Confirmed Engineering Principles
 
-目前尚未正式冻结技术架构。
+- 使用单一 Git 主仓库作为唯一正式工程来源。
+- 多 Agent 在同一仓库协作。
+- 使用 Shared Brain 维护产品事实、决策、未决问题与状态。
+- 后续并行开发使用 Git branch / worktree。
+- 业务能力优先采用数据驱动与后台配置，避免重复硬编码。
+- 不向 Git 提交 API Key、Token、密码、验证码、隐私数据或其他 secrets。
 
-TBD
+## Candidate / TBD
 
-## Engineering Principles
+当前未冻结任何技术组合。此前讨论过的语言、框架、数据库或供应商方案一律视为 Candidate / TBD，只有产品负责人后续正式确认后，才能转为 Confirmed Architecture。
 
-- 使用单一 Git 主仓库。
-- 后续多 Agent 使用 branch / worktree 协作。
-- 产品规则不得硬编码在多个地方形成重复事实来源。
-- 未来业务配置应尽可能通过后台或数据驱动，而不是每次修改客户端代码。
-- 密钥与环境变量不得进入 Git。
-
-## Planned Components
-
-以下仅为规划类别，并不代表已经创建：
-
-- Mobile
-- HarmonyOS
-- Backend API
-- Admin CMS
-- Database
-- Media
-- AI Gateway
-
-具体技术方案：
-
-TBD
-
-## Architecture Decisions Pending
-
-见：
-
-docs/OPEN_QUESTIONS.md
+待定技术问题统一维护在 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md)，不在本文件中提前作结论。
