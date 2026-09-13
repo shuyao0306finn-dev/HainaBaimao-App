@@ -6,7 +6,7 @@ V0 - Repository & Shared Brain
 
 ## Current Task
 
-初始化 Git、本地共享文档与 GitHub 私有仓库。
+V0 基础设施初始化已完成。
 
 ## Environment Check
 
@@ -15,23 +15,27 @@ V0 - Repository & Shared Brain
 - winget: 1.29.290
 - Git path: `C:\Program Files\Git\cmd\git.exe`
 - GitHub CLI path: `C:\Program Files\GitHub CLI\gh.exe`
+- GitHub account: `shuyao0306finn-dev`
 - Git user.name: 已配置，保持不变
 - Git user.email: 已配置，保持不变
 - Git default branch: main
 - Repository location: `D:\用户文件\Desktop\HainaBaimao-App`
+- GitHub repository: `https://github.com/shuyao0306finn-dev/HainaBaimao-App`
+- GitHub visibility: Private
 - Storage: 固定 NVMe SSD
 
 ## Completed
 
 - 已初始化本地 Git 仓库，默认分支为 main。
 - 已建立 V0 共享文档结构。
+- 已登录 GitHub CLI。
+- 已创建 GitHub 私有仓库并推送 main 分支。
 - 未创建任何 App 工程或业务代码。
 
 ## Pending
 
-- GitHub CLI 尚未登录。
-- GitHub 私有仓库尚未创建。
+- 无。
 
 ## Next Step
 
-完成 GitHub 登录后，创建并推送私有仓库 `HainaBaimao-App`。
+等待产品负责人安排下一阶段任务。
