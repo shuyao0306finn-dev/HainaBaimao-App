@@ -22,6 +22,7 @@ V0 基础设施初始化已完成。
 - Repository location: `D:\用户文件\Desktop\HainaBaimao-App`
 - GitHub repository: `https://github.com/shuyao0306finn-dev/HainaBaimao-App`
 - GitHub visibility: Private
+- GitHub network: 当前命令行不会自动继承 Windows 用户代理；连接超时时应临时读取并使用当前系统代理，不要写入永久 Git 配置
 - Storage: 固定 NVMe SSD
 
 ## Completed
